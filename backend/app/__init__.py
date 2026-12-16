@@ -1,0 +1,1 @@
+"""SiteScribe FastAPI application package."""
